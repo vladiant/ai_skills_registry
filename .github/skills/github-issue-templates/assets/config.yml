@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question or start a discussion
+    url: "[REPO_URL]/discussions"
+    about: Open-ended help, ideas, and show-and-tell belong in Discussions.
+  - name: Report a security vulnerability
+    url: "[REPO_URL]/security/advisories/new"
+    about: Please report vulnerabilities privately here. Do not open a public issue.
