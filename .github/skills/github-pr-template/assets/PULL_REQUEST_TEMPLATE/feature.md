@@ -1,3 +1,5 @@
+# Feature
+
 ## Motivation
 
 <!-- What user or maintainer problem does this feature solve? -->
@@ -6,15 +8,15 @@ Closes #
 
 ## Design summary
 
-<!-- The approach in a few sentences. Mention alternatives you rejected and why. -->
+<!-- Summarize the approach and alternatives you rejected. -->
 
 ## API or behavior changes
 
-<!-- New or changed public interfaces, flags, config, defaults. Write "None" if there are none. -->
+<!-- Changed interfaces, flags, config, or defaults. Write "None" if needed. -->
 
 ## How it was tested
 
-```
+```text
 [TEST_COMMAND]
 ```
 

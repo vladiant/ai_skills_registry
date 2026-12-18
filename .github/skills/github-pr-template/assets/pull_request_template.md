@@ -1,10 +1,12 @@
+# Pull Request
+
 ## What and why
 
-<!-- What does this change do, and why is it needed? Focus on the reason; the diff shows the how. -->
+<!-- What does this change do, and why is it needed? The diff shows the how. -->
 
 ## Linked issues
 
-<!-- Use a closing keyword so the issue closes on merge. Delete this section if there is none. -->
+<!-- Use a closing keyword. Delete this section if there is no issue. -->
 Closes #
 
 ## Type of change
@@ -20,7 +22,7 @@ Closes #
 ## How it was tested
 
 <!-- Commands you ran and what you saw. Include new or updated tests. -->
-```
+```text
 [TEST_COMMAND]
 ```
 

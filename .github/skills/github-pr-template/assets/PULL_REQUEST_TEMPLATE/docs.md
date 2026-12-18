@@ -1,3 +1,5 @@
+# Documentation
+
 ## What changed in the docs
 
 <!-- Which pages or files, and what was missing, wrong, or unclear? -->

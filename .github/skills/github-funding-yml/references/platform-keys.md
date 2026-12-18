@@ -1,15 +1,16 @@
 # FUNDING.yml platform keys
 
-Source: GitHub Docs, "Displaying a sponsor button in your repository". Re-check the page if a platform seems missing, because the list grows.
+Source: GitHub Docs, "Displaying a sponsor button in your repository".
+Re-check the page if a platform seems missing, because the list grows.
 
 | Key | Value format | Example | Multiple allowed |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `github` | username or org | `github: [octocat, my-org]` | up to 4 |
 | `patreon` | username | `patreon: octocat` | no |
 | `open_collective` | collective slug | `open_collective: my-project` | no |
 | `ko_fi` | username | `ko_fi: octocat` | no |
 | `tidelift` | `platform/package` | `tidelift: npm/left-pad` | no |
-| `community_bridge` | project name (LFX Mentorship) | `community_bridge: my-project` | no |
+| `community_bridge` | project name | `community_bridge: my-project` | no |
 | `liberapay` | username | `liberapay: octocat` | no |
 | `issuehunt` | username | `issuehunt: octocat` | no |
 | `polar` | username | `polar: octocat` | no |
@@ -21,6 +22,8 @@ Tidelift platforms: `npm`, `pypi`, `rubygems`, `maven`, `packagist`, `nuget`.
 
 Notes:
 
-- Custom URLs must start with `http://` or `https://` or GitHub treats them as relative paths.
+- Custom URLs must start with `http://` or `https://`; otherwise, GitHub treats
+  them as relative paths.
 - In a YAML list, quote any URL that contains a colon.
-- An org or personal account can set a default Sponsor button for all its repos through a `.github` community health repository.
+- An org or personal account can set a default Sponsor button for all its repos
+  through a `.github` community health repository.

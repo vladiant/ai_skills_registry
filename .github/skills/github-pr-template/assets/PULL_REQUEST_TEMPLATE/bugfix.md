@@ -1,3 +1,5 @@
+# Bug Fix
+
 ## The bug
 
 <!-- What was going wrong, and who was affected? -->
@@ -15,7 +17,7 @@ Fixes #
 ## Regression test
 
 <!-- The test that fails before this change and passes after. -->
-```
+```text
 [TEST_COMMAND]
 ```
 
