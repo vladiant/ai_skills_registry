@@ -101,6 +101,12 @@ up-to-date version.
   boundaries.
 - `agents-md-refactor` — refactor an existing `AGENTS.md` into a minimal root
   file plus separate topic docs following progressive disclosure.
+- `github-funding-yml` — create or update `.github/FUNDING.yml` to add
+  repository funding and sponsorship links.
+- `github-issue-templates` — create or improve GitHub issue forms and the
+  issue template chooser, including bug, feature, question, and docs forms.
+- `github-pr-template` — create or improve GitHub pull request templates,
+  including shared checklists and bugfix, docs, and feature variants.
 
 ## Available agents
 
