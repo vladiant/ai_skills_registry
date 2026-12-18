@@ -1,0 +1,34 @@
+name: Question or documentation issue
+description: Ask a usage question or point out unclear or missing documentation
+title: "[Docs]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For open-ended help or discussion, [GitHub Discussions]([REPO_URL]/discussions) is usually faster.
+        Use this form when the documentation is wrong, missing, or confusing.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of issue is this?
+      options:
+        - Documentation is missing
+        - Documentation is wrong or outdated
+        - Documentation is unclear
+        - Usage question
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Where did you look?
+      description: Link to the page, file, or section.
+      placeholder: https://...
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What were you trying to do, and what is the gap or confusion?
+    validations:
+      required: true

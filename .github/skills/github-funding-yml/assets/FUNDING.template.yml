@@ -1,0 +1,15 @@
+# Sponsor button config. Keep only the platforms you actually use.
+# Docs: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/displaying-a-sponsor-button-in-your-repository
+
+# github: [USERNAME]                 # up to 4 usernames or orgs
+# patreon: USERNAME
+# open_collective: COLLECTIVE-SLUG
+# ko_fi: USERNAME
+# tidelift: npm/PACKAGE-NAME         # npm | pypi | rubygems | maven | packagist | nuget
+# community_bridge: PROJECT-NAME
+# liberapay: USERNAME
+# issuehunt: USERNAME
+# polar: USERNAME
+# buy_me_a_coffee: USERNAME
+# thanks_dev: u/gh/USERNAME
+# custom: ["https://example.com/donate"]   # up to 4 full URLs
